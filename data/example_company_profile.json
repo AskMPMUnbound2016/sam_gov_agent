@@ -1,0 +1,50 @@
+{
+  "company_name": "Tech Solutions Inc",
+  "naics_codes": ["541512", "541519", "541330"],
+  "keywords": [
+    "software development",
+    "cloud computing",
+    "cybersecurity",
+    "data analytics",
+    "artificial intelligence",
+    "machine learning",
+    "DevOps",
+    "agile development"
+  ],
+  "capabilities": [
+    "AWS",
+    "Azure",
+    "Python",
+    "Java",
+    "React",
+    "Docker",
+    "Kubernetes",
+    "CI/CD",
+    "Security Clearance",
+    "Agile/Scrum"
+  ],
+  "certifications": [
+    "ISO 9001",
+    "CMMI Level 3",
+    "AWS Partner",
+    "Microsoft Gold Partner"
+  ],
+  "set_asides": ["8(a)", "SDVOSB"],
+  "preferred_agencies": ["DOD", "DHS", "VA", "DOE"],
+  "contract_vehicles": ["GSA Schedule 70", "SEWP V"],
+  "geographic_preferences": ["Washington DC", "Virginia", "Maryland", "Remote"],
+  "contract_value_range": [100000, 10000000],
+  "past_performance_domains": [
+    "Enterprise Software Development",
+    "Cloud Migration",
+    "Cybersecurity Implementation",
+    "Data Analytics Solutions"
+  ],
+  "min_response_days": 14,
+  "open_to_teaming": true,
+  "teaming_preferences": {
+    "preferred_role": "prime",
+    "willing_to_sub": true,
+    "partnership_types": ["joint_venture", "subcontract", "mentor_protege"]
+  }
+}
