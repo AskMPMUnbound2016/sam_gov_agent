@@ -1,0 +1,65 @@
+{
+  "_comment": "=== YOUR COMPANY CRITERIA - EDIT THIS FILE ===",
+
+  "company_name": "Your Company Name",
+
+  "_naics_help": "Your primary NAICS codes (6-digit industry classifications)",
+  "naics_codes": [
+    "541512",
+    "541519"
+  ],
+
+  "_keywords_help": "Keywords that should appear in opportunities you want",
+  "keywords": [
+    "software development",
+    "cloud computing",
+    "cybersecurity",
+    "data analytics"
+  ],
+
+  "_capabilities_help": "Specific technologies or capabilities you have",
+  "capabilities": [
+    "AWS",
+    "Azure",
+    "Python",
+    "Java",
+    "Docker",
+    "Kubernetes"
+  ],
+
+  "_setasides_help": "Set-aside programs you qualify for (8(a), SDVOSB, WOSB, HUBZone, etc.)",
+  "set_asides": [
+    "8(a)",
+    "SDVOSB"
+  ],
+
+  "_agencies_help": "Government agencies you prefer to work with",
+  "preferred_agencies": [
+    "DOD",
+    "DHS",
+    "VA",
+    "NASA"
+  ],
+
+  "_geographic_help": "Locations where you can perform work (include 'Remote' if applicable)",
+  "geographic_preferences": [
+    "Washington DC",
+    "Virginia",
+    "Maryland",
+    "Remote"
+  ],
+
+  "_value_help": "Contract value range you're targeting (min and max in dollars)",
+  "contract_value_min": 100000,
+  "contract_value_max": 10000000,
+
+  "_response_help": "Minimum days you need to prepare a response",
+  "min_response_days": 14,
+
+  "_exclude_help": "Keywords that indicate opportunities to skip",
+  "exclude_keywords": [
+    "construction",
+    "janitorial",
+    "landscaping"
+  ]
+}
